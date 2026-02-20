@@ -1,4 +1,7 @@
-geopandas
+pandas
 matplotlib
-contextily
 scikit-learn
+shapely
+folium
+mapclassify
+geopandas
