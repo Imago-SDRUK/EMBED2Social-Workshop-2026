@@ -15,7 +15,7 @@
       },
       {
         "extension": "./extension",
-        "load": "static/remoteEntry.35b6c65bd99dab37b910.js",
+        "load": "static/remoteEntry.c72939064c854c98a34f.js",
         "name": "@jupyter-widgets/jupyterlab-manager"
       },
       {
@@ -46,12 +46,12 @@
       },
       {
         "extension": "./extension",
-        "load": "static/remoteEntry.bc173584c67553ce6427.js",
+        "load": "static/remoteEntry.2ced3424874d82819c43.js",
         "name": "jupyter-matplotlib"
       },
       {
         "extension": "./extension",
-        "load": "static/remoteEntry.9820424e3923b8cb329b.js",
+        "load": "static/remoteEntry.75ef053ae02f40a820e3.js",
         "name": "jupyterlab-jupytext"
       },
       {
@@ -67,7 +67,7 @@
       },
       {
         "extension": "./extension",
-        "load": "static/remoteEntry.5e9cf5db83490c7d4a35.js",
+        "load": "static/remoteEntry.947e7668b1e910c542ce.js",
         "name": "nbdime-jupyterlab",
         "style": "./style"
       }

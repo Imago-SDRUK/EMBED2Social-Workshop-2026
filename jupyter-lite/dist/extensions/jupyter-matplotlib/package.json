@@ -1,6 +1,6 @@
 {
   "name": "jupyter-matplotlib",
-  "version": "0.11.8",
+  "version": "0.12.0",
   "description": "Matplotlib Jupyter Interactive Widget",
   "author": "Matplotlib Development team",
   "license": "BSD-3-Clause",
@@ -50,7 +50,7 @@
       }
     },
     "_build": {
-      "load": "static/remoteEntry.bc173584c67553ce6427.js",
+      "load": "static/remoteEntry.2ced3424874d82819c43.js",
       "extension": "./extension"
     }
   },
