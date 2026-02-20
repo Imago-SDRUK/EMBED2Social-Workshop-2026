@@ -30,5 +30,5 @@ build_jlite:
 		jupyter lite build --contents content --output-dir dist
 
 serve_jlite:
-	jupyter lite serve --output-dir assets/jupyter-lite
+	jupyter lite serve --output-dir jupyter-lite/dist
 
